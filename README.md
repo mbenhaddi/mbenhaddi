@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="moon-dark.svg">
-  <img src="moon-light.svg" width="100%" alt="The moon, typed in characters. Three pictures take turns, one per night: the moon between the Roman emperors Septimius Severus and Caracalla, the moon with Caracalla in profile and the name Mohamed Benhaddi, and the moon with the name alone.">
+  <img src="moon-light.svg" width="100%" alt="Tonight's moon, typed in characters, with the name Mohamed Benhaddi.">
 </picture>
 
 I'm Moha, a product generalist in Valencia. I find the data, build the automation around it, test what ships and help customers use it.

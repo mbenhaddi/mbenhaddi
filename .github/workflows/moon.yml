@@ -1,4 +1,4 @@
-# Draws the header of this profile again every night: three headers take turns, always in the same two files.
+# Draws the header of this profile again every night: tonight's moon, always in the same two files.
 # Just after midnight in Valencia (00:17 in winter, 01:17 in summer), with the moon of that date.
 name: moon of tonight
 on:
